@@ -1,0 +1,50 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Android
+*.iml
+local.properties
+**/.gradle/
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Node / Vue
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# .NET
+**/bin/
+**/obj/
+.vs/
+
+# App runtime / uploads
+uploads/
+**/uploads/
+
+# Secrets & local config (copy from *.example.* before first run)
+.env
+.env.*
+!.env.example
+backend/HappyEnglish.Api/appsettings.json
+backend/HappyEnglish.Api/appsettings.Development.json

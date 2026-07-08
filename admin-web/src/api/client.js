@@ -1,0 +1,24 @@
+import axios from 'axios'
+
+const api = axios.create({
+  baseURL: import.meta.env.VITE_API_BASE_URL || 'http://localhost:5204',
+  timeout: 30000
+})
+
+api.interceptors.request.use((config) => {
+  const token = localStorage.getItem('admin_token')
+  if (token) {
+    config.headers.Authorization = `Bearer ${token}`
+  }
+  return config
+})
+
+export default api
+
+export function unwrap(response) {
+  const body = response.data
+  if (!body.success) {
+    throw new Error(body.message || '请求失败')
+  }
+  return body.data
+}

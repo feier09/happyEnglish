@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="HappyEnglish.Api/HappyEnglish.Api.csproj" />
+  <Project Path="HappyEnglish.Core/HappyEnglish.Core.csproj" />
+  <Project Path="HappyEnglish.Infrastructure/HappyEnglish.Infrastructure.csproj" />
+</Solution>
